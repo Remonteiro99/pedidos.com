@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <title>Pizzaria da Renata</title>
+    <style>
+      body { font-family: Arial, sans-serif; text-align: center; }
+      .cardapio { margin: 20px; }
+      button { padding: 10px 20px; margin: 10px; cursor: pointer; }
+    </style>
+  </head>
+  <body>
+    <h1>🍕 Pizzaria teste </h1>
+    <h2>Monte seu pedido</h2>
+
+    <div class="cardapio">
+      <label>Sabor:
+        <select id="sabor">
+          <option>Calabresa</option>
+          <option>Mussarela</option>
+          <option>Frango com Catupiry</option>
+        </select>
+      </label>
+      <br><br>
+      <label>Tamanho:
+        <select id="tamanho">
+          <option>Pequena</option>
+          <option>Média</option>
+          <option>Grande</option>
+        </select>
+      </label>
+      <br><br>
+      <button onclick="enviarPedido()">Finalizar Pedido</button>
+    </div>
+  </body>
+</html>
